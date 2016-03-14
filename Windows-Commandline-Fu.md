@@ -1,3 +1,8 @@
+### Great resources for continued reading
+
+<http://ccm.net/faq/403-command-prompts-for-windows> <br> 
+<https://www.gfi.com/blog/57-tips-admin/>
+
 ### Resolve external IP in CLI
 For native windows:
 
