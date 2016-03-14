@@ -1,5 +1,6 @@
 ### Resolve external IP in CLI
 For native windows:
+
     nslookup myip.opendns.com resolver1.opendns.com
 
 For powershell:
