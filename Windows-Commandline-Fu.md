@@ -16,5 +16,21 @@ For powershell:
 
     Echo stuff | clip
 
+### HTTP via cli
+Groks http
 
+    http://curl.haxx.se/
 
+Powershell:
+
+    $wc = new-object System.Net.WebClient
+    $wc.DownloadString("http://myexternalip.com/raw")
+
+### Stuck GPO
+Remove:
+    
+	HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy
+
+Run:
+
+    gpupdate /force
