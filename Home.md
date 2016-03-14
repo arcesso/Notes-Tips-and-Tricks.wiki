@@ -1,7 +1,7 @@
-# Resolve external IP in CLI
+### Resolve external IP in CLI
 For native windows:
-nslookup myip.opendns.com resolver1.opendns.com
+    nslookup myip.opendns.com resolver1.opendns.com
 
 For powershell:
-$wc = new-object System.Net.WebClient
-$wc.DownloadString("http://myexternalip.com/raw")
+    $wc = new-object System.Net.WebClient
+    $wc.DownloadString("http://myexternalip.com/raw")
